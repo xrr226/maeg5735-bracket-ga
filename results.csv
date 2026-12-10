@@ -1,0 +1,19 @@
+metric,value,unit
+uniform thickness (baseline),20.0,mm
+uniform mass (baseline),7.8500,kg
+all-max mass (over-designed),9.8125,kg
+validation segments,4,-
+validation designs,14641,-
+validation GA mass,5.0044,kg
+validation brute-force mass,5.0044,kg
+validation GA gap,0.0000,%
+main segments,8,-
+main designs,214358881,-
+main GA thickness profile,20 18 16 12 10 8 5 4,mm
+main GA mass,4.5628,kg
+main mass saving,41.88,%
+main GA evaluations,2440,-
+main evaluations / design space,0.00114,%
+main stress utilisation,97.7,%
+main deflection,1.66,mm
+main deflection utilisation,83.0,%
